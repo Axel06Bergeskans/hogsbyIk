@@ -1,0 +1,15 @@
+
+.navButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: large;
+    margin-left: 2%;
+    height: 60%;
+    width: auto;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
