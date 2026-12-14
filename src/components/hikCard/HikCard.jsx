@@ -1,11 +1,9 @@
 import "../hikCard/hikCard.css"
-import cardImage from "../../Images/HikBlack.png"
 
-export default function HikCard(){
+export default function HikCard({children}){
     return(
         <div className="hikCard">
-            <img src={cardImage} />
-            <h1>Välkommen till Högsby Idrottsklubb</h1>
+            {children}
         </div>
     )
 }

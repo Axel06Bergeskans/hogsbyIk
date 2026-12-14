@@ -1,8 +1,11 @@
+import React from "react"
 import { Route, Routes } from "react-router"
 import Home from "./pages/Home"
 import PcHeader from "./components/headerComponent/PCHeader"
+import About from "./pages/About"
+import ClubBoard from "./pages/ClubBoard"
 
- //Hello world
+
 export default function App() {
   return (
 
@@ -15,6 +18,8 @@ export default function App() {
       <main>
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} /> 
+          <Route path="/board" element={<ClubBoard />} /> 
         </Routes>
       </main>
 

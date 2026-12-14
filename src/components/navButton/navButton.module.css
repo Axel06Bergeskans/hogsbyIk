@@ -5,11 +5,14 @@
     align-items: center;
     font-weight: bold;
     font-size: large;
-    margin-left: 2%;
+    margin-left: 2rem;
     height: 60%;
+    gap: 2px;
     width: auto;
     background-color: transparent;
     border: none;
     cursor: pointer;
     color: white;
 }
+
+
